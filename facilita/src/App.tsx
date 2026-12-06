@@ -36,7 +36,7 @@ type Screen = 'start' | 'session' | 'done' | 'account'
 
 const AdminPanel = lazy(() => import('./AdminPanel'))
 
-const staff = ['Eduardo', 'Leandro', 'Alan C', 'Alan B']
+const staff = ['Eduardo', 'Natanael', 'Alan C', 'Alan B']
 const sectors = ['Massas, Leite Pó e Aveias', 'Bolacha, Biscoitos, Café e Diet', 'Doces, Leites e Descartáveis', 'Bebidas']
 const monthFormatSectors = ['Limpeza', 'Perfumaria']
 
